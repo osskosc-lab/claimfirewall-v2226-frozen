@@ -138,6 +138,8 @@ python ..\verification_kit\verify_hashes.py --outputs corridor_v2226_outputs --l
 
 Windows では T104 の SKIP（115/116 PASS）が期待値です。シンボリックリンクの作成に Developer Mode または昇格が必要な場合があります。OS が拒否してテストが失敗したときは、テスト ID とエラー文を Issue に書いてください。
 
+なお、この PowerShell コマンド列そのものは実機では未検証です。Windows での検証は CI 上の `ci_verify.py` によるものです。
+
 ## 独立ログの提出
 
 別環境で上記を実行したら、[.github/ISSUE_TEMPLATE/reproduction.md](.github/ISSUE_TEMPLATE/reproduction.md) のテンプレートで GitHub Issue を開いてください。環境、フル 64 桁のハッシュ、Suite Summary 行、終了コード、および生ログ（`stdout.log`）の添付が必要です。
@@ -164,3 +166,11 @@ Windows では T104 の SKIP（115/116 PASS）が期待値です。シンボリ�
 - 第三者による独立再現と、この運用環境の外でのバイナリ SHA-256 再計算は、公開時点では未了です。
 - Windows では置換成立後の検証経路は未到達です。確認した Windows は Server 2025 だけです。
 - 同一運用者が起動した CI は第三者再現ではありません。
+
+## ライセンス / License
+
+このライセンス表記は凍結後に追加した外側のメタデータです。凍結パッケージ（`frozen/claim_firewall_v2226_FINAL_FROZEN.zip` および `frozen/` 内の封緘済みファイル）のバイト列は変わっていません。
+
+Source code and scripts: MIT (LICENSE); reports, documentation, and figures: CC BY 4.0 (LICENSE-DOCS). The frozen release archive is unchanged.
+
+ソースコードとスクリプトは MIT（[LICENSE](LICENSE)）、レポート・文書・図は CC BY 4.0（[LICENSE-DOCS](LICENSE-DOCS)）です。凍結リリースのアーカイブは未改変です。
