@@ -1,0 +1,4 @@
+*.zip binary
+*.zip -text -diff -merge
+*.pdf binary
+*.png binary
